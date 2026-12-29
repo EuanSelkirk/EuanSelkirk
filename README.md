@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Euan Selkirk</h1>
 <h3 align="center">Systems-minded Full-Stack Developer | React, Node, DevOps</h3>
 
+<p align="center"><a href="https://portfolio.euanselkirk.dev/">View my portfolio</a></p>
+
 <p align="center">
 I build production web platforms, developer infrastructure, and data-driven tools.<br>
 Currently focused on competition software, climbing analytics, and DevOps systems.
